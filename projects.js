@@ -13,7 +13,7 @@ const projects = [
   credit: { title: "Southwark Street at Night", by: "mhx", license: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:Southwark_Street_at_Night_(8365519907).jpg" },
   tags: ["Power BI", "Python", "STATS19", "Key Influencers", "Forecasting", "Road safety", "Critical evaluation"],
   short: "Data analysis was done with the help of Python; I cleaned 513,801 collision records (2021–2025) and created a four-page Power BI report which highlights KSI rates instead of total collisions numbers.",
-  badge: "Tool or concept application · 399 words",
+  badge: "Tool or concept application",
   blocks: [
     { h: "Introduction" },
     { p: "One of the major targets of the Southwark council is to reduce the number of collisions among which the majority are pedestrians and cyclists (Southwark Council, 2023, p. 18). All these collisions were reported and published publicly via STAT19. In this project I have analysed STAT19 publicly available data reported by police (Department for Transport (DfT), 2026b) and get some clear insights for the council." },
@@ -48,7 +48,7 @@ const projects = [
     <span class="verdict">Tribunal: airline liable for its chatbot</span>`,
   tags: ["Case analysis", "AI ethics", "AI4People", "Governance", "Customer service AI", "Moffatt v. Air Canada"],
   short: "Air Canada's chatbot told the distressed customer, that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this.",
-  badge: "Case-based analysis · 399 words",
+  badge: "Case-based analysis",
   blocks: [
     { h: "Introduction" },
     { p: "Air Canada's chatbot told the distressed customer, that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this. The following analysis deals with the tribunal case of ‘Moffatt v. Air Canada’ (2024) for business performance and ethics." },
@@ -89,7 +89,7 @@ const projects = [
   credit: { title: "Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting", by: "Shixart1985", license: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg" },
   tags: ["Digital strategy", "IKEA Kreativ", "SWOT analysis", "Barney's VRIN tests", "Retail AI", "Privacy", "Technology Acceptance Model"],
   short: "The application of artificial intelligence in the retail industry is now moving towards the point of purchase. With the use of AI-powered visualization technology, consumers can redesign their spaces and view product samples even before buying them.",
-  badge: "Digital strategy insight · 399 words",
+  badge: "Digital strategy insight",
   blocks: [
     { h: "Introduction" },
     { p: "The application of artificial intelligence in the retail industry is now moving towards the point of purchase. With the use of AI-powered visualization technology, consumers can redesign their spaces and view product samples even before buying them. This article discusses the trend using IKEA Kreativ as an example." },
