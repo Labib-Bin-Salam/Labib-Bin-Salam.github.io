@@ -16,7 +16,7 @@ const projects = [
   badge: "Tool or concept application · 399 words",
   blocks: [
     { h: "Introduction" },
-    { p: "The number of collisions reduction was the major target for Southwark Council, and less killed or injured (Southwark Council, 2023, p. 18). With the information contained within the STATS19 police report of road collision incidents (Department for Transport (DfT), 2026b), this entry further develops the analysis work on road safety carried out by the TRL using Power BI, it's built in AI and its analytics." },
+    { p: "One of the major targets of the Southwark council is to reduce the number of collisions among which the majority are pedestrians and cyclists (Southwark Council, 2023, p. 18). All these collisions were reported and published publicly via STAT19. In this project I have analysed STAT19 publicly available data reported by police (Department for Transport (DfT), 2026b) and get some clear insights for the council." },
     { h: "Application" },
     { p: "Data analysis was done with the help of Python; I cleaned 513,801 collision records (2021–2025) and created a four-page Power BI report which highlights KSI rates instead of total collisions numbers. For example, collisions in Southwark decreased from 988 to 924, whereas KSI collisions increased from 169 to 204, resulting in the increase in KSI rate from 17.1% to 22.1% (see Figure 1)." },
     { ul: [
@@ -35,7 +35,7 @@ const projects = [
     { p: "Both indicators measure collision reporting and not road conditions. In officer-attended crashes, KSI rates grew from 22.4% to 26.7% while in self-reported crashes they rose from 9.2% to 15.3%. Nevertheless, police underreporting makes the data unreliable (DfT, 2026c; Elvik and Mysen, 1999). Furthermore, the dashboard indicates potential causes yet fails to distinguish patterns from random factors. The forecast has overestimated the 2025 numbers by 10%, proving the importance of human discretion and awareness of automation bias (Agrawal, Gans and Goldfarb, 2018; Parasuraman and Manzey, 2010)." },
     { p: "In general, the dashboard uses severity rather than exposure-related indicators. The increase in Southwark is significant (z = 2.7), while the afternoon peak stems from collision numbers. Power BI is a useful and easy-to-use tool for councils." },
     { h: "Conclusion" },
-    { p: "Power BI's AI features turned a dashboard into a sharper question: is Southwark's rise in serious collisions on the road, or in how they are reported? They could not answer it, and the forecast was no better than last year's average. I would deploy the dashboard, show forecasts as ranges, ask the police to audit how severity is recorded, and keep a named officer accountable." }
+    { p: "Power BI's AI features helped us to identify the important questions which is, the increase of the serious road collisions, but it couldn’t explain any reason behind it. It just helped to get the knowledge, but human knowledge needs here to understand the full picture and explain with proper reasoning. Council can use the dashboard and its useful, but human remain responsible for decisions." }
   ]
 },
 {
@@ -53,7 +53,7 @@ const projects = [
   badge: "Case-based analysis · 399 words",
   blocks: [
     { h: "Introduction" },
-    { p: "Air Canada's chatbot told the distressed customer, that a bereavement discount could be used after the trip. Air Canada's policy was contrary to this. The following analysis deals with the tribunal case of 'Moffatt v. Air Canada' (2024) for business performance and ethics." },
+    { p: "Air Canada's chatbot told the distressed customer, that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this. The following analysis deals with the tribunal case of ‘Moffatt v. Air Canada’ (2024) for business performance and ethics." },
     { h: "Analysis" },
     { p: "Moffatt took fully priced flights following the advice of the chatbot, but Air Canada did not accept any refund request (Figure 6). During the tribunal proceedings, Air Canada disclaimed responsibility regarding the chatbot's remarks and treated the chatbot as a different entity legally speaking. This move of Air Canada was termed as \"remarkable submission\" by the tribunal which ruled that Air Canada had not exercised due diligence to maintain the accuracy of its chatbot (Moffatt v. Air Canada, 2024, paras. 27–28, 32)." },
     { timeline: [
@@ -77,7 +77,7 @@ const projects = [
         ["Liability denied", "International publicity, chatbot apparently withdrawn", "Explicability: accountability", "Named owner, fast goodwill refunds"]
       ] }, cap: "Table 1. Failures in the Air Canada case mapped to performance implications, the five AI4People principles and controls (author's own analysis)." },
     { h: "Conclusion" },
-    { p: "AI application in the case does not transfer accountability to someone else. The organisations must consider a chatbot an official of the company and make sure that there is a single source of information regarding the policies, pre-test the system before its implementation, and escalate all complex questions to humans. Air Canada provided its customer with CA$200 voucher; returning the balance of CA$650.88 would most likely prevent the compensation." }
+    { p: "The organisation must always be responsible to provide company’s information via chatbot or any AI system, and it should be properly updated with the policies and other new added information’s. It’s highly recommended to go through pre-test of the system before the deployment and for any critical or complex questions it should forward it to the human agent. Overall, this entire case proves how important it is to manage AI system alongside of the human oversights." }
   ]
 },
 {
@@ -95,8 +95,10 @@ const projects = [
   blocks: [
     { h: "Introduction" },
     { p: "The application of artificial intelligence in the retail industry is now moving towards the point of purchase. With the use of AI-powered visualization technology, consumers can redesign their spaces and view product samples even before buying them. This article discusses the trend using IKEA Kreativ as an example." },
+    { p: "The retail industries are moving towards the use of artificial intelligence and purchasing are depending on the AI aswell." },
     { h: "Trend analysis" },
-    { p: "The IKEA Kreativ app uses computer vision technology as well as 3D modelling to scan the room, get rid of all the furniture in it, and then add models of products to it (IKEA, 2022). This is similar to how the already mentioned IKEA Place app (Ozturkcan, 2021) operates in that it solves one problem." },
+    { p: "The IKEA Kreativ app uses computer vision technology as well as 3D modelling to scan the room, get rid of all the furniture in it, and then add models of products to it (IKEA, 2022)." },
+    { p: "This is similar to how the already mentioned IKEA Place app (Ozturkcan, 2021) operates in that it solves one problem." },
     { steps: [
       ["1 · Scan", "A phone captures the room and its dimensions.", "Risk: images of the home are stored."],
       ["2 · Erase", "Computer vision removes the existing furniture.", "Risk: errors distort the scene."],
@@ -124,7 +126,7 @@ const projects = [
         ["Overall", "A temporary advantage from the tool; a sustained one only from the data and workflows around it, and substitutes cap even that", ""]
       ] }, cap: "Table 2. Barney's (1991) four tests of sustained advantage applied to IKEA Kreativ (author's own analysis)." },
     { h: "Conclusion" },
-    { p: "For IKEA, visualisation is most valuable where product uncertainty is high, but it is an enabler, not a strategy. It should be paired with IKEA's own showrooms and swatches, fed by its own catalogue and usage data, judged on returns and conversion, not engagement, and protected by privacy safeguards." }
+    { p: "As stated, there were both pros and cons of the Kreativ system but overall, it brought IKEA to a next level where the customers can see their furniture into their room virtually and can also match with their room theme. It should be paired with IKEA's own showrooms and swatches, fed by its own catalogue and usage data, judged on returns and conversion, not engagement, and protected by privacy safeguards." }
   ]
 }
 ];
@@ -136,7 +138,7 @@ const reflection = {
     { h: "How my understanding evolved" },
     { compare: ["Before the module", "\"Is the model accurate?\"", "After the module", "\"Is this system useful, fair and accountable?\""], cap: "Figure 10. How my guiding question changed over the module (author's own)." },
     { p: "As a data analyst, my earlier work, from a logistic regression model on diabetes data to Power BI dashboards, had taught me to judge a model by its accuracy and a dashboard by its clarity. I assumed that if the analysis was right, good decisions would follow." },
-    { p: "Two module sessions unsettled that assumption. In the Week 2 lectorial I stress-tested a generative AI marketing strategy for a campus coffee shop. I expected invented sources; instead every source was real, but two were applied to contexts where they did not transfer, and the strategy optimised engagement while ignoring the university's duty of care. My accuracy test could not detect advice that was well sourced and still wrong. Then, on 4 November, Khan (2026) argued that every firm can rent the same model, so advantage lies in data, workflows and people. That matched my experience. In my fatigue-detection work for Transport for London, my analysis changed a decision that accountable managers then took: automation and augmentation intertwined (Raisch and Krakowski, 2021)." },
+    { p: "Two module sessions unsettled that assumption. In the Week 2 lectorial I stress-tested a generative AI marketing strategy for a campus coffee shop. I expected invented sources; instead, every source was real, but two were applied to contexts where they did not transfer, and the strategy optimised engagement while ignoring the university's duty of care. My accuracy test could not detect advice that was well sourced and still wrong. Then, on 4 November, Khan (2026) argued that every firm can rent the same model, so advantage lies in data, workflows and people. That matched my experience. In my fatigue-detection work for Transport for London, my analysis changed a decision that accountable managers then took: automation and augmentation intertwined (Raisch and Krakowski, 2021)." },
     { p: "This portfolio bore that out: Power BI's AI described how collisions were recorded, not why they happened (Entry 1), Air Canada's chatbot failed on governance (Entry 2), and Kreativ's edge lay in IKEA's data (Entry 3). Accuracy is necessary, not sufficient." },
     { h: "Ethical and societal insights" },
     { p: "First, accountability cannot be delegated to a system. Second, bias enters through ordinary analytical choices. Obermeyer et al. (2019) showed that a US healthcare algorithm underestimated Black patients' needs because it used cost as a proxy for illness. This was uncomfortable to read. My diabetes model reported an accuracy score and a confusion matrix, but I never asked who would bear the cost of a missed diagnosis. Third, privacy: a helpful tool still turns images of someone's home into personal data once linked to an account (Entry 3). Fourth, what goes unreported goes uncounted (Entry 1)." },
