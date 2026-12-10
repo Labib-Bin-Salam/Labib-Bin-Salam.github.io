@@ -12,7 +12,7 @@ const projects = [
     </div>`,
   credit: { title: "Southwark Street at Night", by: "mhx", license: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:Southwark_Street_at_Night_(8365519907).jpg" },
   tags: ["Power BI", "Python", "STATS19", "Key Influencers", "Forecasting", "Road safety", "Critical evaluation"],
-  short: "Cleaned 513,801 STATS19 collision records (2021–2025) in Python and built a four-page Power BI report, then tested Power BI's AI features (Key Influencers, Explain the increase, forecasting) on Southwark's collisions.",
+  short: "Data analysis was done with the help of Python; I cleaned 513,801 collision records (2021–2025) and created a four-page Power BI report which highlights KSI rates instead of total collisions numbers.",
   badge: "Tool or concept application · 399 words",
   blocks: [
     { h: "Introduction" },
@@ -26,9 +26,7 @@ const projects = [
     ] },
     { fig: [{ src: "images/image1.png" }], cap: "Figure 1. Southwark page of my STATS19 dashboard, built in Power BI Desktop from DfT (2026b) data, with my numbered annotations. Southwark has the fifth-highest collision count of London's 33 local authorities: 4,839 collisions, 950 of them KSI. The full project is at https://www.datascienceportfol.io/LabibSalam/projects/9 (author's own work)." },
     { fig: [{ src: "images/image2.png" }], cap: "Figure 2. Workflow: the highlighted AI layer was run on Southwark's records in the same report (Figures 4 and 5) (author's own diagram)." },
-    { h: "Risk factors and data quality" },
     { fig: [{ src: "images/image3.png", label: "(a) Risk factors" }, { src: "images/image4.png", label: "(b) Data quality" }], cap: "Figure 3. Two national pages of the dashboard: (a) risk factors, where the KSI rate is highest on unlit roads at night (34.9%, against 23.2% in daylight); (b) data quality, which tracks the STATS19 review's recommendations (DfT, 2021): the injury-based share of records rises from 49.6% to 86.5%, and recorded KSI collisions rise 17% from 2021 to 2025 but 13% once adjusted for that change (DfT, 2026a). In Southwark the injury-based flag appears only in 2025 while the adjustment changes nothing in any year, an inconsistency I could not resolve (author's own work)." },
-    { h: "Power BI's AI features" },
     { fig: [{ src: "images/image5.jpg", label: "(a) Key Influencers" }, { src: "images/image6.jpg", label: "(b) Explain the increase, 2023 to 2024" }], cap: "Figure 4. Power BI's AI features run on Southwark's 4,839 collisions: (a) Key Influencers, where 25.3% of officer-attended collisions were KSI against 12.0% of self-reported ones; (b) \"Explain the increase\" on the rise from 194 to 215 KSI collisions (the panel's \"Total Collisions\" is filtered to KSI), by reporting route, one of the ten breakdowns it offered. Power BI Desktop, 4 December 2026 (author's own screenshots)." },
     { fig: [{ src: "images/image7.jpg", label: "(a) Forecast for 2026" }, { src: "images/image8.jpg", label: "(b) Back-test, 2025 hidden" }], cap: "Figure 5. Power BI's built-in forecast of monthly KSI collisions in Southwark, with its 95% band: (a) forecast for 2026, 183 in total; (b) back-test using the \"Ignore the last\" setting with 2025 hidden, where the forecast totals 224 against an actual 204. Its mean absolute error was 3.5 a month, against 3.0 for repeating 2024's monthly average and 5.25 for repeating each month of 2024 (author's own screenshots and calculation)." },
     { h: "Critical evaluation" },
@@ -49,7 +47,7 @@ const projects = [
     </div>
     <span class="verdict">Tribunal: airline liable for its chatbot</span>`,
   tags: ["Case analysis", "AI ethics", "AI4People", "Governance", "Customer service AI", "Moffatt v. Air Canada"],
-  short: "Analysis of the tribunal case 'Moffatt v. Air Canada' (2024): what a chatbot's wrong refund advice means for business performance, ethics and accountability, mapped to the five AI4People principles.",
+  short: "Air Canada's chatbot told the distressed customer, that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this.",
   badge: "Case-based analysis · 399 words",
   blocks: [
     { h: "Introduction" },
@@ -68,13 +66,13 @@ const projects = [
     { p: "The chatbot of Air Canada was removed two days after the ruling was made even though the firm had already invested in customer service AI (Belanger, 2024). The CA$812.02 award would not cause any financial loss to Air Canada since it had earned CA$21.8 billion in that year (Air Canada, 2024), however, the international media might have impacted its reputation (Yagoda, 2024). There is a study suggesting that customers blame the companies for their wrongdoings and not the service robot (Belanche et al., 2020). This implies that chatbots require appropriate supervision from humans." },
     { p: "AI must be transparent and responsible from the ethical point of view (Floridi et al., 2018). Air Canada did not accept its responsibilities and shifted the burden of the erroneous information on its customers." },
     { table: {
-      head: ["Failure", "Performance implication", "Ethical principle (Floridi et al., 2018)", "Control needed"],
+      head: ["Failure", "Performance implication", "Ethical principle (Floridi <i>et al.</i>, 2018)", "Control needed"],
       rows: [
-        ["Chatbot contradicted official policy", "Refund claim, tribunal costs", "Non-maleficence: avoid harm", "Single source of policy content, pre-launch testing"],
-        ["Sensitive query handled by a chatbot", "Poor experience at an emotional moment", "Beneficence: promote well-being", "Trained human hand-off for bereavement and complaints"],
-        ["Customer decided on false information", "Sale made on terms the airline would not honour", "Autonomy: informed choice", "Link every answer to the policy page it relies on"],
-        ["Customer left to check the chatbot against the policy page", "Complaint escalated to a tribunal", "Justice: fair share of burdens", "Honour the chatbot's answers by default, up to a set value"],
-        ["Liability denied", "International publicity, chatbot apparently withdrawn", "Explicability: accountability", "Named owner, fast goodwill refunds"]
+        ["Chatbot contradicted official policy", "Refund claim, tribunal costs", "<i>Non-maleficence</i><br>avoid harm", "Single source of policy content, pre-launch testing"],
+        ["Sensitive query handled by a chatbot", "Poor experience at an emotional moment", "<i>Beneficence</i><br>promote well-being", "Trained human hand-off for bereavement and complaints"],
+        ["Customer decided on false information", "Sale made on terms the airline would not honour", "<i>Autonomy</i><br>informed choice", "Link every answer to the policy page it relies on"],
+        ["Customer left to check the chatbot against the policy page", "Complaint escalated to a tribunal", "<i>Justice</i><br>fair share of burdens", "Honour the chatbot's answers by default, up to a set value"],
+        ["Liability denied", "International publicity, chatbot apparently withdrawn", "<i>Explicability</i><br>accountability", "Named owner, fast goodwill refunds"]
       ] }, cap: "Table 1. Failures in the Air Canada case mapped to performance implications, the five AI4People principles and controls (author's own analysis)." },
     { h: "Conclusion" },
     { p: "The organisation must always be responsible to provide company’s information via chatbot or any AI system, and it should be properly updated with the policies and other new added information’s. It’s highly recommended to go through pre-test of the system before the deployment and for any critical or complex questions it should forward it to the human agent. Overall, this entire case proves how important it is to manage AI system alongside of the human oversights." }
@@ -90,7 +88,7 @@ const projects = [
     <div class="ar-steps"><span>Scan</span><span>Erase</span><span class="on">Place</span><span>Decide</span></div>`,
   credit: { title: "Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting", by: "Shixart1985", license: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg" },
   tags: ["Digital strategy", "IKEA Kreativ", "SWOT analysis", "Barney's VRIN tests", "Retail AI", "Privacy", "Technology Acceptance Model"],
-  short: "A strategy insight on AI-powered room visualisation in retail, using IKEA Kreativ: how it works, where each step adds risk, a SWOT matrix and Barney's four tests of sustained advantage.",
+  short: "The application of artificial intelligence in the retail industry is now moving towards the point of purchase. With the use of AI-powered visualization technology, consumers can redesign their spaces and view product samples even before buying them.",
   badge: "Digital strategy insight · 399 words",
   blocks: [
     { h: "Introduction" },
@@ -112,7 +110,7 @@ const projects = [
     { swot: [
       ["Internal · helpful", "Strengths", ["Owned capability: Geomagical Labs, acquired in 2020", "Reduces product uncertainty at scale", "Generates customer behaviour data"]],
       ["Internal · harmful", "Weaknesses", ["Visual only, with no touch or comfort", "Dependence on scan, colour and dimension accuracy", "High cost of 3D models for a full catalogue", "Staff retraining as roles shift to design advice", "Dependence on customers' devices and app platforms"]],
-      ["External · helpful", "Opportunities", ["Online furniture shoppers still face high uncertainty", "Generative AI maturing into personalised design advice", "Sector-wide generative AI value: a ceiling, not a visualisation forecast (Chui et al., 2023)"]],
+      ["External · helpful", "Opportunities", ["Online furniture shoppers still face high uncertainty", "Generative AI maturing into personalised design advice", "Sector-wide generative AI value: a ceiling, not a visualisation forecast (Chui <i>et al.</i>, 2023)"]],
       ["External · harmful", "Threats", ["Privacy and data-security duties for room images (Information Commissioner's Office, 2023)", "Imitation by rivals such as Wayfair's Decorify and Muse (Wayfair, 2023; 2025)", "Marking duties for AI-generated or manipulated images, now in application, if Kreativ's renders fall in scope (Regulation (EU) 2024/1689, 2024, art. 50(2))"]]
     ], cap: "Figure 9. SWOT matrix for IKEA's AI-powered visualisation (author's own analysis)." },
     { p: "Table 2 applies Barney's (1991) four tests of sustained advantage: Kreativ passes the first, value, and fails the last, substitution, because rivals' showrooms and swatches reduce the same uncertainty without it. Ingka Group, IKEA's largest franchisee, bought Geomagical Labs rather than licensing a tool (Ingka Group, 2020), yet Wayfair (2023) piloted generative restyling and has since built on it (Wayfair, 2025). IKEA resembles what Ruokonen and Ritala (2024) call an asset augmenter, an incumbent turning existing assets into an AI advantage: its edge lies in the catalogue, stores and usage data around the model (Iansiti and Lakhani, 2020)." },
@@ -138,17 +136,17 @@ const reflection = {
     { h: "How my understanding evolved" },
     { compare: ["Before the module", "\"Is the model accurate?\"", "After the module", "\"Is this system useful, fair and accountable?\""], cap: "Figure 10. How my guiding question changed over the module (author's own)." },
     { p: "As a data analyst, my earlier work, from a logistic regression model on diabetes data to Power BI dashboards, had taught me to judge a model by its accuracy and a dashboard by its clarity. I assumed that if the analysis was right, good decisions would follow." },
-    { p: "Two module sessions unsettled that assumption. In the Week 2 lectorial I stress-tested a generative AI marketing strategy for a campus coffee shop. I expected invented sources; instead, every source was real, but two were applied to contexts where they did not transfer, and the strategy optimised engagement while ignoring the university's duty of care. My accuracy test could not detect advice that was well sourced and still wrong. Then, on 4 November, Khan (2026) argued that every firm can rent the same model, so advantage lies in data, workflows and people. That matched my experience. In my fatigue-detection work for Transport for London, my analysis changed a decision that accountable managers then took: automation and augmentation intertwined (Raisch and Krakowski, 2021)." },
+    { p: "Two module sessions unsettled that assumption. In the Week 2 lectorial I stress-tested a generative AI marketing strategy for a campus coffee shop. I expected invented sources; instead, every source was real, but two were applied to contexts where they did not transfer, and the strategy optimised engagement while ignoring the university's duty of care. My accuracy test could not detect advice that was well sourced and still wrong. Then, on 4 November, Khan (2026) argued that every firm can rent the same model, so advantage lies in data, workflows and people. That matched my experience. In my fatigue-detection work for Transport for London, my analysis changed a decision that accountable managers then took automation and augmentation intertwined (Raisch and Krakowski, 2021)." },
     { p: "This portfolio bore that out: Power BI's AI described how collisions were recorded, not why they happened (Entry 1), Air Canada's chatbot failed on governance (Entry 2), and Kreativ's edge lay in IKEA's data (Entry 3). Accuracy is necessary, not sufficient." },
     { h: "Ethical and societal insights" },
-    { p: "First, accountability cannot be delegated to a system. Second, bias enters through ordinary analytical choices. Obermeyer et al. (2019) showed that a US healthcare algorithm underestimated Black patients' needs because it used cost as a proxy for illness. This was uncomfortable to read. My diabetes model reported an accuracy score and a confusion matrix, but I never asked who would bear the cost of a missed diagnosis. Third, privacy: a helpful tool still turns images of someone's home into personal data once linked to an account (Entry 3). Fourth, what goes unreported goes uncounted (Entry 1)." },
-    { p: "I had treated ethics as a compliance check at the end of a project. Mapping Air Canada's failures to Floridi et al.'s (2018) principles showed me that most were design decisions made before launch." },
+    { p: "First, accountability cannot be delegated to a system. Second, bias enters through ordinary analytical choices. Obermeyer <i>et al.</i> (2019) showed that a US healthcare algorithm underestimated Black patients' needs because it used cost as a proxy for illness. This was uncomfortable to read. My diabetes model reported an accuracy score and a confusion matrix, but I never asked who would bear the cost of a missed diagnosis. Third, privacy: a helpful tool still turns images of someone's home into personal data once linked to an account (Entry 3). Fourth, what goes unreported goes uncounted (Entry 1)." },
+    { p: "I had treated ethics as a compliance check at the end of a project. Mapping Air Canada's failures to Floridi <i>et al.</i>'s (2018) principles showed me that most were design decisions made before launch." },
     { h: "Applying this in my professional future" },
     { p: "I plan to work as a data and business analyst improving UK customer experience." },
     { ul: [
-      "<b>Document my dashboards.</b> By 31 January 2027 my STATS19 dashboard, and each one after it, will carry a one-page card stating its data source, limits and recording caveats, adapting model cards (Mitchell et al., 2019). <i>Test: a colleague can name two things it cannot tell them.</i>",
-      "<b>Verify before I rely.</b> From 1 January 2027 I will run the Week 2 stress test on every AI-assisted output I submit or send to a client, because people working beyond an AI tool's capability are less often correct (Dell'Acqua et al., 2026). <i>Test: a dated check log, reviewed on 31 March 2027.</i>",
-      "<b>Research responsibly.</b> Before my IKEA Kreativ survey is finalised, I will add measures of trust and privacy concern. <i>Test: one hypothesis predicts a negative effect, such as privacy concern lowering intention to use.</i>"
+      "<b>Document my dashboards</b><br>By 31 January 2027 my STATS19 dashboard, and each one after it, will carry a one-page card stating its data source, limits and recording caveats, adapting model cards (Mitchell <i>et al.</i>, 2019). Test: a colleague can name two things it cannot tell them.",
+      "<b>Verify before I rely</b><br>From 1 January 2027 I will run the Week 2 stress test on every AI-assisted output I submit or send to a client, because people working beyond an AI tool's capability are less often correct (Dell'Acqua <i>et al.</i>, 2026). Test: a dated check log, reviewed on 31 March 2027.",
+      "<b>Research responsibly</b><br>Before my IKEA Kreativ survey is finalised, I will add measures of trust and privacy concern. Test: one hypothesis predicts a negative effect, such as privacy concern lowering intention to use."
     ] },
     { h: "Closing" },
     { p: "The module has moved my attention from the accuracy of a model to the accountability of the system around it. I cannot yet claim to practise this; the three tests above are how I will find out." },
@@ -157,7 +155,7 @@ const reflection = {
   ]
 };
 
-/* References (Harvard), from portfolio-text.md */
+/* References (Harvard), from the author's Word document (uncited Microsoft entries left out) */
 const references = [
   "Agrawal, A., Gans, J. and Goldfarb, A. (2018) <i>Prediction machines: The simple economics of artificial intelligence</i>. Boston, MA: Harvard Business Review Press.",
   "Air Canada (2024) <i>Air Canada reports fourth quarter and full year 2023 financial results</i> [Press release]. 16 February. Available at: <a href=\"https://www.newswire.ca/news-releases/air-canada-reports-fourth-quarter-and-full-year-2023-financial-results-839893770.html\" target=\"_blank\" rel=\"noopener\">https://www.newswire.ca/news-releases/air-canada-reports-fourth-quarter-and-full-year-2023-financial-results-839893770.html</a> (Accessed: 29 November 2026).",
@@ -180,9 +178,6 @@ const references = [
   "Information Commissioner's Office (2023) <i>Guidance on AI and data protection</i>. Available at: <a href=\"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/\" target=\"_blank\" rel=\"noopener\">https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/</a> (Accessed: 28 November 2026).",
   "Ingka Group (2020) <i>Ingka Group acquires Geomagical Labs</i> [Press release]. 2 April. Available at: <a href=\"https://www.ingka.com/newsroom/ingka-group-acquires-geomagical-labs/\" target=\"_blank\" rel=\"noopener\">https://www.ingka.com/newsroom/ingka-group-acquires-geomagical-labs/</a> (Accessed: 28 November 2026).",
   "Khan, R. (2026) 'Generative AI in business: From innovation to strategic impact' [Lecture]. <i>7BUS2252: Essentials of Artificial Intelligence in Business and Digital Management</i>. University of Hertfordshire. 4 November.",
-  "Microsoft (2025) <i>Use the Analytics pane in Power BI</i>. Available at: <a href=\"https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-analytics-pane\" target=\"_blank\" rel=\"noopener\">https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-analytics-pane</a> (Accessed: 4 December 2026).",
-  "Microsoft (2026a) <i>Apply insights in Power BI to explain fluctuations in visuals</i>. Available at: <a href=\"https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-insights\" target=\"_blank\" rel=\"noopener\">https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-insights</a> (Accessed: 4 December 2026).",
-  "Microsoft (2026b) <i>Key influencers visualizations tutorial</i>. Available at: <a href=\"https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-influencers\" target=\"_blank\" rel=\"noopener\">https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-influencers</a> (Accessed: 4 December 2026).",
   "Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I.D. and Gebru, T. (2019) 'Model cards for model reporting', <i>Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT* '19)</i>. Atlanta, GA, 29–31 January. New York: ACM, pp. 220–229. Available at: <a href=\"https://doi.org/10.1145/3287560.3287596\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1145/3287560.3287596</a>",
   "'Moffatt v. Air Canada' (2024) British Columbia Civil Resolution Tribunal, 2024 BCCRT 149. <i>Civil Resolution Tribunal Decisions</i>. Available at: <a href=\"https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do\" target=\"_blank\" rel=\"noopener\">https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do</a> (Accessed: 28 November 2026).",
   "Obermeyer, Z., Powers, B., Vogeli, C. and Mullainathan, S. (2019) 'Dissecting racial bias in an algorithm used to manage the health of populations', <i>Science</i>, 366(6464), pp. 447–453. Available at: <a href=\"https://doi.org/10.1126/science.aax2342\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1126/science.aax2342</a>",
