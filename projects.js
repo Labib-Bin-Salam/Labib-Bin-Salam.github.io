@@ -47,13 +47,13 @@ const projects = [
     </div>
     <span class="verdict">Tribunal: airline liable for its chatbot</span>`,
   tags: ["Case analysis", "AI ethics", "AI4People", "Governance", "Customer service AI", "Moffatt v. Air Canada"],
-  short: "Air Canada's chatbot told the distressed customer, that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this.",
+  short: "Air Canada's chatbot told the distressed customer that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this.",
   badge: "Case-based analysis",
   blocks: [
     { h: "Introduction" },
-    { p: "Air Canada's chatbot told the distressed customer, that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this. The following analysis deals with the tribunal case of ‘Moffatt v. Air Canada’ (2024) for business performance and ethics." },
+    { p: "Air Canada launched its website chatbot as an AI \"experiment\" to reduce pressure on its call centre during flight delays and cancellations, expecting automation to lower its costs over time (Belanger, 2024). Air Canada's chatbot told the distressed customer that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this. The following analysis deals with the tribunal case of ‘Moffatt v. Air Canada’ (2024) for business performance and ethics." },
     { h: "Analysis" },
-    { p: "Moffatt took fully priced flights following the advice of the chatbot, but Air Canada did not accept any refund request (Figure 6). During the tribunal proceedings, Air Canada disclaimed responsibility regarding the chatbot's remarks and treated the chatbot as a different entity legally speaking. This move of Air Canada was termed as \"remarkable submission\" by the tribunal which ruled that Air Canada had not exercised due diligence to maintain the accuracy of its chatbot (Moffatt v. Air Canada, 2024, paras. 27–28, 32)." },
+    { p: "Moffatt took fully priced flights following the advice of the chatbot, but Air Canada refused the refund and offered only a CA$200 coupon (Figure 6). During the tribunal proceedings, Air Canada disclaimed responsibility regarding the chatbot's remarks and treated the chatbot as a different entity legally speaking. This move of Air Canada was termed as \"remarkable submission\" by the tribunal which ruled that Air Canada had not exercised due diligence to maintain the accuracy of its chatbot (Moffatt v. Air Canada, 2024, paras. 27–28, 32)." },
     { timeline: [
       ["November 2022", "The chatbot says a bereavement fare can be claimed within 90 days."],
       ["Booking", "Moffatt buys full-price flights, relying on that answer."],
@@ -63,7 +63,7 @@ const projects = [
     ], cap: "Figure 6. Sequence of events in 'Moffatt v. Air Canada' (author's own summary of the tribunal decision, Belanger, 2024, and Air Canada, 2024)." },
     { p: "There was no explanation for why the chatbot made that mistake. Retrieval of a rule is the most straightforward task for automation as per Huang & Rust (2018), but even then, the chatbot made that mistake, and the telephone operator did not retrieve that rule too (para. 19). It was an issue of governance because nobody checked the information being provided through either channel." },
     { h: "Critical evaluation" },
-    { p: "The chatbot of Air Canada was removed two days after the ruling was made even though the firm had already invested in customer service AI (Belanger, 2024). The CA$812.02 award would not cause any financial loss to Air Canada since it had earned CA$21.8 billion in that year (Air Canada, 2024), however, the international media might have impacted its reputation (Yagoda, 2024). There is a study suggesting that customers blame the companies for their wrongdoings and not the service robot (Belanche et al., 2020). This implies that chatbots require appropriate supervision from humans." },
+    { p: "Two days after the ruling, the chatbot no longer appeared on Air Canada's website, even though the firm had invested in it to lower its costs (Belanger, 2024). The CA$812.02 award would not cause any financial loss to Air Canada since it had earned CA$21.8 billion in that year (Air Canada, 2024), however, the international media might have impacted its reputation (Yagoda, 2024). There is a study suggesting that customers blame the companies for their wrongdoings and not the service robot (Belanche et al., 2020). This implies that chatbots require appropriate supervision from humans." },
     { p: "AI must be transparent and responsible from the ethical point of view (Floridi et al., 2018). Air Canada did not accept its responsibilities and shifted the burden of the erroneous information on its customers." },
     { table: {
       head: ["Failure", "Performance implication", "Ethical principle (Floridi <i>et al.</i>, 2018)", "Control needed"],
