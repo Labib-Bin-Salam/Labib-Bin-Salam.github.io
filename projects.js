@@ -149,9 +149,7 @@ const reflection = {
       "<b>Research responsibly</b><br>Before my IKEA Kreativ survey is finalised, I will add measures of trust and privacy concern. Test: one hypothesis predicts a negative effect, such as privacy concern lowering intention to use."
     ] },
     { h: "Closing" },
-    { p: "The module has moved my attention from the accuracy of a model to the accountability of the system around it. I cannot yet claim to practise this; the three tests above are how I will find out." },
-    { h: "Statement on the use of generative AI" },
-    { p: "I used a generative AI assistant (Claude, Anthropic) extensively in producing this portfolio: to draft and edit the text, design the page, run Power BI's AI features on my STATS19 report and check its figures against the data, run the IKEA Kreativ test, and check sources. I directed the work, reviewed it and take responsibility for its content." }
+    { p: "The module has moved my attention from the accuracy of a model to the accountability of the system around it. I cannot yet claim to practise this; the three tests above are how I will find out." }
   ]
 };
 
