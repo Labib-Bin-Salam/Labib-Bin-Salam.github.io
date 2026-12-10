@@ -33,7 +33,7 @@ const projects = [
     { p: "Both indicators measure collision reporting and not road conditions. In officer-attended crashes, KSI rates grew from 22.4% to 26.7% while in self-reported crashes they rose from 9.2% to 15.3%. Nevertheless, police underreporting makes the data unreliable (DfT, 2026c; Elvik and Mysen, 1999). Furthermore, the dashboard indicates potential causes yet fails to distinguish patterns from random factors. The forecast has overestimated the 2025 numbers by 10%, proving the importance of human discretion and awareness of automation bias (Agrawal, Gans and Goldfarb, 2018; Parasuraman and Manzey, 2010)." },
     { p: "In general, the dashboard uses severity rather than exposure-related indicators. The increase in Southwark is significant (z = 2.7), while the afternoon peak stems from collision numbers. Power BI is a useful and easy-to-use tool for councils." },
     { h: "Conclusion" },
-    { p: "Power BI's AI features helped us to identify the important questions which is, the increase of the serious road collisions, but it couldn’t explain any reason behind it. It just helped to get the knowledge, but human knowledge needs here to understand the full picture and explain with proper reasoning. Council can use the dashboard and its useful, but human remain responsible for decisions." }
+    { p: "Power BI's AI features helped to identify the important question, the rise in serious collisions in Southwark, but they could not explain why it happened, and the forecast was less accurate than simply repeating last year's average. The council can use the dashboard, but human judgement is needed to understand the full picture, and humans remain responsible for decisions." }
   ]
 },
 {
@@ -75,7 +75,7 @@ const projects = [
         ["Liability denied", "International publicity, chatbot apparently withdrawn", "<i>Explicability</i><br>accountability", "Named owner, fast goodwill refunds"]
       ] }, cap: "Table 1. Failures in the Air Canada case mapped to performance implications, the five AI4People principles and controls (author's own analysis)." },
     { h: "Conclusion" },
-    { p: "The organisation must always be responsible to provide company’s information via chatbot or any AI system, and it should be properly updated with the policies and other new added information’s. It’s highly recommended to go through pre-test of the system before the deployment and for any critical or complex questions it should forward it to the human agent. Overall, this entire case proves how important it is to manage AI system alongside of the human oversights." }
+    { p: "This case shows that a company is responsible for everything its chatbot says. Both the chatbot and the telephone agent gave the wrong rule, so the problem was governance, not just the technology. Air Canada should keep one updated source for its policies, test the system before deployment, send complex or sensitive questions to a human agent, and accept responsibility when it gets things wrong." }
   ]
 },
 {
@@ -124,7 +124,7 @@ const projects = [
         ["Overall", "A temporary advantage from the tool; a sustained one only from the data and workflows around it, and substitutes cap even that", ""]
       ] }, cap: "Table 2. Barney's (1991) four tests of sustained advantage applied to IKEA Kreativ (author's own analysis)." },
     { h: "Conclusion" },
-    { p: "As stated, there were both pros and cons of the Kreativ system but overall, it brought IKEA to a next level where the customers can see their furniture into their room virtually and can also match with their room theme. It should be paired with IKEA's own showrooms and swatches, fed by its own catalogue and usage data, judged on returns and conversion, not engagement, and protected by privacy safeguards." }
+    { p: "As stated, Kreativ has both pros and cons. It helps customers see furniture in their own room before buying, but rivals can copy the software, so the tool alone gives IKEA only a temporary advantage. It should be paired with IKEA's own showrooms and swatches, fed by its own catalogue and usage data, judged on returns and conversion, not engagement, and protected by privacy safeguards." }
   ]
 }
 ];
