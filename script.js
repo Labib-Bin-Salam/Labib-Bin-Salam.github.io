@@ -91,7 +91,6 @@ const groups = {};
 references.forEach((r, i) => { const k = sortKey(r)[0]; (groups[k] = groups[k] || []).push({ r, n: i + 1 }); });
 
 document.getElementById("referencesBody").innerHTML = `
-  <p class="ref-intro">${references.length} sources cited across the three entries and the reflective summary, in Harvard style.</p>
   ${Object.keys(groups).map(letter => `
     <section class="ref-group">
       <h5 class="ref-letter">${letter}</h5>
