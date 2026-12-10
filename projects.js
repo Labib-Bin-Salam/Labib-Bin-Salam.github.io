@@ -21,7 +21,7 @@ const projects = [
     { p: "Data analysis was done with the help of Python; I cleaned 513,801 collision records (2021–2025) and created a four-page Power BI report which highlights KSI rates instead of total collisions numbers. For example, collisions in Southwark decreased from 988 to 924, whereas KSI collisions increased from 169 to 204, resulting in the increase in KSI rate from 17.1% to 22.1% (see Figure 1)." },
     { ul: [
       "<b>Time:</b> 38% of all collisions happened between 15:00 and 19:59, yet the KSI rate in those hours (19.5%) was almost the same as in any other time (19.7%).",
-      "<b>Benchmark:</b> The KSI rate in Southwark is 19.6% against 26.3% elsewhere. Yet, the self-reported collision in Southwark constitutes 42.5% against 13.1% elsewhere.",
+      "<b>Benchmark:</b> The KSI rate in Southwark is 19.6% against 16.3% in the rest of London (26.3% in the rest of Great Britain). The self-reported collision in Southwark constitutes 42.5% against 40.6% in the rest of London (13.1% in the rest of Great Britain).",
       "<b>Speed Limit:</b> 76% of all collisions happened in 20mph speed limit roads, and the KSI rate was 20.3% against 17.6%."
     ] },
     { fig: [{ src: "images/image1.png" }], cap: "Figure 1. Southwark page of my STATS19 dashboard, built in Power BI Desktop from DfT (2026b) data, with my numbered annotations. Southwark has the fifth-highest collision count of London's 33 local authorities: 4,839 collisions, 950 of them KSI. The full project is at https://www.datascienceportfol.io/LabibSalam/projects/9 (author's own work)." },
