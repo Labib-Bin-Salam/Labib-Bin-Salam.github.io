@@ -76,7 +76,41 @@ document.getElementById("reflectionBody").innerHTML = `
   ${reflection.blocks.map(renderBlock).join("")}`;
 
 /* references list */
-document.getElementById("referencesBody").innerHTML = references.map(r => `<p class="ref">${r}</p>`).join("");
+/* Each reference is split into author + year, the citation itself, an "Accessed" note and a compact link button,
+   and the list is grouped under A–Z letters so it can be scanned. */
+function splitRef(r) {
+  let url = "", accessed = "";
+  r = r.replace(/\s*Available at:\s*<a href="([^"]+)"[^>]*>[^<]*<\/a>/, (_, u) => { url = u; return ""; });
+  r = r.replace(/\s*\(Accessed: ([^)]+)\)\.?/, (_, d) => { accessed = d; return ""; });
+  const m = r.match(/^(.+?\(\d{4}[a-z]?\))\s*(.*)$/);
+  return { who: m ? m[1] : "", rest: (m ? m[2] : r).replace(/[\s.]*$/, "."), url, accessed };
+}
+const linkLabel = u => u.includes("doi.org") ? "DOI" : new URL(u).hostname.replace(/^www\./, "");
+const sortKey = r => r.replace(/<[^>]+>/g, "").replace(/^['‘]/, "").toUpperCase();
+const groups = {};
+references.forEach((r, i) => { const k = sortKey(r)[0]; (groups[k] = groups[k] || []).push({ r, n: i + 1 }); });
+
+document.getElementById("referencesBody").innerHTML = `
+  <p class="ref-intro">${references.length} sources cited across the three entries and the reflective summary, in Harvard style.</p>
+  ${Object.keys(groups).map(letter => `
+    <section class="ref-group">
+      <h5 class="ref-letter">${letter}</h5>
+      <ol class="ref-list">
+        ${groups[letter].map(({ r, n }) => {
+          const x = splitRef(r);
+          return `<li class="ref-item">
+            <span class="ref-num">${String(n).padStart(2, "0")}</span>
+            <div class="ref-text">
+              <p><b class="ref-who">${x.who}</b> ${x.rest}</p>
+              ${x.url || x.accessed ? `<div class="ref-meta">
+                ${x.url ? `<a class="ref-link" href="${x.url}" target="_blank" rel="noopener" title="${x.url}">${linkLabel(x.url)} <span aria-hidden="true">↗</span></a>` : ""}
+                ${x.accessed ? `<span class="ref-acc">Accessed ${x.accessed}</span>` : ""}
+              </div>` : ""}
+            </div>
+          </li>`;
+        }).join("")}
+      </ol>
+    </section>`).join("")}`;
 
 /* modal */
 const modal = document.getElementById("modal");
