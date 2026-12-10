@@ -5,13 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Labib Bin Salam – Data Analyst Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
+<div class="progress" aria-hidden="true"></div>
+
 <header class="topbar">
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <p class="site-title">Digital <span>Portfolio</span></p>
+  <p class="tagline">Turning messy data into clear decisions</p>
+  <ul class="stats">
+    <li><b data-count="projects">0</b><span>entries</span></li>
+    <li><b data-count="513801">0</b><span>records analysed</span></li>
+    <li><b>London</b><span>based</span></li>
+  </ul>
 </header>
 
 <div class="layout">
@@ -22,9 +31,9 @@
       <p class="role">Data Analyst / Business Analyst</p>
       <p class="loc">Based in London</p>
       <div class="socials">
-        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18V10H5.67v8h2.67zM7 8.8a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zM18.33 18v-4.4c0-2.15-1.15-3.15-2.68-3.15-1.23 0-1.78.68-2.09 1.16V10h-2.67c.04.75 0 8 0 8h2.67v-4.47c0-.24.02-.48.09-.65.2-.48.64-.97 1.38-.97.97 0 1.36.73 1.36 1.8V18h2.94z"/></svg></a>
-        <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
-        <a href="#" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a href="https://www.linkedin.com/in/labib-bin-salam" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 18V10H5.67v8h2.67zM7 8.8a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zM18.33 18v-4.4c0-2.15-1.15-3.15-2.68-3.15-1.23 0-1.78.68-2.09 1.16V10h-2.67c.04.75 0 8 0 8h2.67v-4.47c0-.24.02-.48.09-.65.2-.48.64-.97 1.38-.97.97 0 1.36.73 1.36 1.8V18h2.94z"/></svg></a>
+        <a href="https://github.com/Labib-Bin-Salam" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+        <a href="mailto:labibsalam0@gmail.com" aria-label="Email (Gmail): labibsalam0@gmail.com" title="labibsalam0@gmail.com"><svg viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></a>
       </div>
       <h6 class="label">ABOUT</h6>
       <p class="about">Passionate Data Analyst with experience in developing reports, analyzing customer behavior, and collaborating with teams to drive business improvements. Skilled in Python, SQL, and Excel, I uncover data insights to optimize revenue and profitability. My background as a Data Analyst Intern in Consumer Lending has honed my ability to enhance business performance, and I am eager to apply my expertise internationally, focusing on improving customer experience in the UK market.</p>
@@ -36,6 +45,9 @@
   <main class="main">
     <h6 class="label" id="projects">PROJECTS</h6>
     <div class="grid" id="grid"></div>
+
+    <h6 class="label" id="reflection">REFLECTIVE SUMMARY</h6>
+    <article class="card reflection" id="reflectionBody"></article>
   </main>
 </div>
 
@@ -48,7 +60,7 @@
   </article>
 </div>
 
-<script src="projects.js"></script>
-<script src="script.js"></script>
+<script src="projects.js?v=10"></script>
+<script src="script.js?v=10"></script>
 </body>
 </html>

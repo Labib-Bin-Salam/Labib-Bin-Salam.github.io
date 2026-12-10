@@ -2,8 +2,15 @@
 const projects = [
 {
   title: "Entry 1: AI-augmented Power BI for road-safety decisions",
-  thumbImg: "images/image1.png",
-  bg: "linear-gradient(135deg,#0f172a,#1e3a8a 60%,#0ea5e9)",
+  bg: "#020617 url('images/southwark-night.jpg') center 45%/cover no-repeat",
+  thumbClass: "story kpi-cover",
+  thumb: `<span class="cover-chip">Southwark · STATS19 · 2021–2025</span>
+    <div class="kpis">
+      <div class="kpi"><b>4,839</b><span>collisions</span></div>
+      <div class="kpi alert"><b>950</b><span>killed or seriously injured</span></div>
+      <div class="kpi"><b>19.6%</b><span>KSI rate</span></div>
+    </div>`,
+  credit: { title: "Southwark Street at Night", by: "mhx", license: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:Southwark_Street_at_Night_(8365519907).jpg" },
   tags: ["Power BI", "Python", "STATS19", "Key Influencers", "Forecasting", "Road safety", "Critical evaluation"],
   short: "Cleaned 513,801 STATS19 collision records (2021–2025) in Python and built a four-page Power BI report, then tested Power BI's AI features (Key Influencers, Explain the increase, forecasting) on Southwark's collisions.",
   badge: "Tool or concept application · 399 words",
@@ -33,8 +40,14 @@ const projects = [
 },
 {
   title: "Entry 2: The Air Canada chatbot ruling",
-  bg: "linear-gradient(135deg,#7f1d1d,#dc2626 55%,#fb923c)",
-  thumb: "AIR CANADA<br><small style='font-size:.5em;letter-spacing:.15em'>CHATBOT RULING</small>",
+  bg: "#1e3a5f url('images/air-canada.jpg') center 62%/cover no-repeat",
+  thumbClass: "story chat-cover",
+  credit: { title: "Air Canada Boeing 787 Dreamliner Departing Toronto Pearson (YYZ) Heading West", by: "Wiki.cullin", license: "CC0", url: "https://commons.wikimedia.org/wiki/File:Air_Canada_Boeing_787_Dreamliner_Departing_Toronto_Pearson_(YYZ)_Heading_West.jpg" },
+  thumb: `<div class="chat">
+      <div class="msg bot"><small>Airline chatbot</small>You can claim the bereavement fare within 90 days of buying your ticket.</div>
+      <div class="msg user">Great, I'll book the full fare now and claim later.</div>
+    </div>
+    <span class="verdict">Tribunal: airline liable for its chatbot</span>`,
   tags: ["Case analysis", "AI ethics", "AI4People", "Governance", "Customer service AI", "Moffatt v. Air Canada"],
   short: "Analysis of the tribunal case 'Moffatt v. Air Canada' (2024): what a chatbot's wrong refund advice means for business performance, ethics and accountability, mapped to the five AI4People principles.",
   badge: "Case-based analysis · 399 words",
@@ -69,8 +82,13 @@ const projects = [
 },
 {
   title: "Entry 3: AI-powered visualisation in retail",
-  thumbImg: "images/image9.jpg",
-  bg: "linear-gradient(135deg,#1e3a8a,#2563eb 55%,#facc15)",
+  bg: "#3f3a33 url('images/living-room.jpg') center 72%/cover no-repeat",
+  thumbClass: "story ar-cover",
+  thumb: `<div class="ar-frame"></div>
+    <span class="cover-chip">AI room visualisation</span>
+    <div class="ar-pin"><i></i><span>3D sofa placed<small>true to scale</small></span></div>
+    <div class="ar-steps"><span>Scan</span><span>Erase</span><span class="on">Place</span><span>Decide</span></div>`,
+  credit: { title: "Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting", by: "Shixart1985", license: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg" },
   tags: ["Digital strategy", "IKEA Kreativ", "SWOT analysis", "Barney's VRIN tests", "Retail AI", "Privacy", "Technology Acceptance Model"],
   short: "A strategy insight on AI-powered room visualisation in retail, using IKEA Kreativ: how it works, where each step adds risk, a SWOT matrix and Barney's four tests of sustained advantage.",
   badge: "Digital strategy insight · 399 words",
@@ -108,14 +126,12 @@ const projects = [
     { h: "Conclusion" },
     { p: "For IKEA, visualisation is most valuable where product uncertainty is high, but it is an enabler, not a strategy. It should be paired with IKEA's own showrooms and swatches, fed by its own catalogue and usage data, judged on returns and conversion, not engagement, and protected by privacy safeguards." }
   ]
-},
-{
-  title: "Reflective summary: From accurate models to accountable systems",
-  bg: "linear-gradient(135deg,#312e81,#7c3aed 55%,#f472b6)",
-  thumb: "FROM ACCURATE<br>MODELS TO<br>ACCOUNTABLE SYSTEMS",
-  tags: ["Reflection", "AI ethics", "Accountability", "Bias", "Privacy", "Professional development"],
-  short: "How my guiding question changed from \"Is the model accurate?\" to \"Is this system useful, fair and accountable?\", the ethical and societal insights behind it, and three dated, testable commitments for my career.",
-  badge: "Reflective summary · 526 words",
+}
+];
+
+/* Reflective summary: shown as a plain text section below the projects, not as a card */
+const reflection = {
+  title: "From accurate models to accountable systems",
   blocks: [
     { h: "How my understanding evolved" },
     { compare: ["Before the module", "\"Is the model accurate?\"", "After the module", "\"Is this system useful, fair and accountable?\""], cap: "Figure 10. How my guiding question changed over the module (author's own)." },
@@ -137,5 +153,4 @@ const projects = [
     { h: "Statement on the use of generative AI" },
     { p: "I used a generative AI assistant (Claude, Anthropic) extensively in producing this portfolio: to draft and edit the text, design the page, run Power BI's AI features on my STATS19 report and check its figures against the data, run the IKEA Kreativ test, and check sources. I directed the work, reviewed it and take responsibility for its content." }
   ]
-}
-];
+};

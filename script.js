@@ -8,6 +8,7 @@ document.getElementById("grid").innerHTML = projects.map((p, i) => `
   <button class="project" data-i="${i}">
     ${thumbHTML(p)}
     <div class="body">
+      <span class="num">${String(i + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}</span>
       <h3>${p.title}</h3>
       ${tagHTML(p.tags)}
       <p>${p.short}</p>
@@ -15,11 +16,42 @@ document.getElementById("grid").innerHTML = projects.map((p, i) => `
     </div>
   </button>`).join("");
 
+/* motion: count-up stats, scroll progress bar, cards fade in as they scroll into view */
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+document.querySelectorAll("[data-count]").forEach(el => {
+  const target = el.dataset.count === "projects" ? projects.length : +el.dataset.count;
+  if (calm) { el.textContent = target.toLocaleString("en-GB"); return; }
+  const start = performance.now(), dur = 1400;
+  const tick = now => {
+    const t = Math.min((now - start) / dur, 1), eased = 1 - Math.pow(1 - t, 3);
+    el.textContent = Math.round(target * eased).toLocaleString("en-GB");
+    if (t < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+});
+
+const bar = document.querySelector(".progress");
+const setProgress = () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  bar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+};
+addEventListener("scroll", setProgress, { passive: true });
+addEventListener("resize", setProgress);
+setProgress();
+
+if (!calm && "IntersectionObserver" in window) {
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+  }), { threshold: 0.12 });
+  document.querySelectorAll(".project").forEach(c => { c.classList.add("reveal"); io.observe(c); });
+}
+
 
 function thumbHTML(p) {
   return p.thumbImg
-    ? `<div class="thumb has-img" style="background:${p.bg}"><img src="${p.thumbImg}" alt="" loading="lazy"></div>`
-    : `<div class="thumb" style="background:${p.bg}">${p.thumb}</div>`;
+    ? `<div class="thumb has-img" style="background:${p.bg}"><img src="${p.thumbImg}" alt="" loading="lazy"${p.thumbPos ? ` style="object-position:${p.thumbPos}"` : ""}></div>`
+    : `<div class="thumb ${p.thumbClass || ""}" style="background:${p.bg}">${p.thumb}</div>`;
 }
 
 const cap = c => c ? `<figcaption>${c}</figcaption>` : "";
@@ -38,6 +70,11 @@ function renderBlock(b) {
   return "";
 }
 
+/* reflective summary as a plain text section */
+document.getElementById("reflectionBody").innerHTML = `
+  <h2>${reflection.title}</h2>
+  ${reflection.blocks.map(renderBlock).join("")}`;
+
 /* modal */
 const modal = document.getElementById("modal");
 const body = document.getElementById("modalBody");
@@ -47,6 +84,7 @@ function openProject(i) {
   body.innerHTML = `
     ${thumbHTML(p)}
     <div class="content">
+      ${p.credit ? `<p class="credit">Cover photo: <a href="${p.credit.url}" target="_blank" rel="noopener">${p.credit.title}</a> by ${p.credit.by}, ${p.credit.license}, via Wikimedia Commons</p>` : ""}
       <span class="badge">${p.badge}</span>
       <h2>${p.title}</h2>
       ${tagHTML(p.tags)}
