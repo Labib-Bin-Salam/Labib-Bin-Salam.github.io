@@ -36,7 +36,9 @@ a{color:inherit;text-decoration:none}
 .tag{background:var(--blue-soft);color:var(--blue);font-size:14px;line-height:20px;padding:2px 10px;border-radius:99px}
 
 /* project grid */
-.grid{columns:2;column-gap:26px;margin-bottom:44px}
+.grid{display:flex;flex-direction:column;gap:24px;margin-bottom:44px}
+.grid .project{margin-bottom:0}
+.grid .thumb{height:220px}
 .project{break-inside:avoid;display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid var(--border);border-radius:16px;margin-bottom:26px;overflow:hidden;cursor:pointer;transition:transform .18s,box-shadow .18s,border-color .18s}
 .project:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(30,40,80,.14);border-color:#c7d2fe}
 .thumb{height:150px;display:grid;place-items:center;text-align:center;color:#fff;font-weight:800;font-size:22px;letter-spacing:.04em;line-height:1.15;padding:12px;text-shadow:0 2px 6px rgba(0,0,0,.4);overflow:hidden}
@@ -48,14 +50,6 @@ a{color:inherit;text-decoration:none}
 .project .tags{margin-bottom:12px}
 .project p{font-size:14px;line-height:20px;color:var(--muted)}
 .more{display:inline-block;margin-top:10px;font-size:14px;line-height:20px;color:var(--blue)}
-
-/* experience / education */
-.section{padding:12px 24px;margin-bottom:44px}
-.item{padding:16px 0}
-.item + .item{border-top:1px solid var(--border)}
-.item .date{font-size:14px;line-height:20px;color:var(--muted)}
-.item h4{font-size:16px;line-height:24px;font-weight:600;margin:2px 0 8px}
-.item p{font-size:14px;line-height:20px;color:var(--muted);margin-bottom:10px}
 
 
 /* modal */
@@ -119,7 +113,7 @@ body.lock{overflow:hidden}
   .steps,.swot{grid-template-columns:1fr 1fr}
 }
 @media(max-width:620px){
-  .grid{columns:1}
+  .grid .thumb{height:160px}
   .fig.n2 .figrow,.steps,.swot{grid-template-columns:1fr}
   .compare{flex-direction:column}
   .modal-body .content{padding:22px 18px 28px}
