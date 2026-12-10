@@ -75,6 +75,9 @@ document.getElementById("reflectionBody").innerHTML = `
   <h2>${reflection.title}</h2>
   ${reflection.blocks.map(renderBlock).join("")}`;
 
+/* references list */
+document.getElementById("referencesBody").innerHTML = references.map(r => `<p class="ref">${r}</p>`).join("");
+
 /* modal */
 const modal = document.getElementById("modal");
 const body = document.getElementById("modalBody");

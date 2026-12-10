@@ -104,6 +104,10 @@ a{color:inherit;text-decoration:none}
 .reflection ul{margin:0 0 12px 20px;font-size:15px;line-height:24px;color:#374151}
 .reflection li{margin-bottom:8px}
 .reflection i{color:var(--muted)}
+.references p.ref{font-size:14px;line-height:22px;padding-left:28px;text-indent:-28px;margin-bottom:12px;overflow-wrap:anywhere}
+.references p.ref i{color:inherit}
+.references a{color:var(--blue);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.references a:hover{text-decoration-thickness:2px}
 .credit{font-size:12px;line-height:18px;color:var(--muted);margin:-4px 0 14px}
 .credit a{text-decoration:underline;text-underline-offset:2px}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease,box-shadow .18s,border-color .18s}
