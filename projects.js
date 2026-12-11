@@ -61,7 +61,7 @@ const projects = [
       ["14 February 2024", "The tribunal finds negligent misrepresentation and awards CA$812.02."],
       ["16 February 2024", "Reporters find no chatbot on the website (Belanger, 2024); Air Canada reports record revenue (Air Canada, 2024)."]
     ], cap: "Figure 6. Sequence of events in 'Moffatt v. Air Canada' (author's own summary of the tribunal decision, Belanger, 2024, and Air Canada, 2024)." },
-    { p: "There was no explanation for why the chatbot made that mistake. Retrieval of a rule is the most straightforward task for automation as per Huang and Rust (2018), but even then, the chatbot made that mistake, and the telephone operator did not retrieve that rule too (para. 19). It was an issue of governance because nobody checked the information being provided through either channel." },
+    { p: "There was no explanation for why the chatbot made that mistake. Retrieval of a rule is the most straightforward task for automation as per Huang and Rust (2018), but even then, the chatbot made that mistake, and there is no evidence the phone operator gave the correct rule either (para. 19). This suggests a governance problem." },
     { h: "Critical evaluation" },
     { p: "Two days after the ruling, the chatbot no longer appeared on Air Canada's website, even though the firm had invested in it to lower its costs (Belanger, 2024). The CA$812.02 award would not cause any financial loss to Air Canada since it had earned CA$21.8 billion in that year (Air Canada, 2024), however, the international media might have impacted its reputation (Yagoda, 2024). There is a study suggesting that customers blame the companies for their wrongdoings and not the service robot (Belanche <i>et al.</i>, 2020). This implies that chatbots require appropriate supervision from humans." },
     { p: "AI must be transparent and responsible from the ethical point of view (Floridi <i>et al.</i>, 2018). The chatbot's error harmed a grieving customer (non-maleficence), and his purchase rested on false information (autonomy). Air Canada did not accept its responsibilities and shifted the burden of the erroneous information on its customers (justice, Table 1)." },
@@ -75,7 +75,7 @@ const projects = [
         ["Liability denied", "International publicity, chatbot apparently withdrawn", "<i>Explicability</i><br>accountability", "Named owner, fast goodwill refunds"]
       ] }, cap: "Table 1. Failures in the Air Canada case mapped to performance implications, the five AI4People principles and controls (author's own analysis)." },
     { h: "Conclusion" },
-    { p: "This case shows that a company can be held liable for what its chatbot says. The chatbot gave the wrong rule and the phone agent missed the correct one, so the problem was governance, not just the technology. Air Canada should keep one updated source for its policies, test the system before deployment, send complex or sensitive questions to a human agent, and accept responsibility for errors." }
+    { p: "This case shows that a company can be held liable for what its chatbot says, although the tribunal's ruling is not binding precedent. The chatbot gave the wrong rule, and neither channel was shown to give the correct one, so the problem was governance, not just technology. Air Canada should keep one updated source for its policies, test the system before deployment, send complex or sensitive questions to a human agent, and accept responsibility for errors." }
   ]
 },
 {
