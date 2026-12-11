@@ -120,7 +120,6 @@ function openProject(i) {
   body.innerHTML = `
     ${thumbHTML(p)}
     <div class="content">
-      ${p.credit ? `<p class="credit">Cover photo: <a href="${p.credit.url}" target="_blank" rel="noopener">${p.credit.title}</a> by ${p.credit.by}, ${p.credit.license}, via Wikimedia Commons</p>` : ""}
       <span class="badge">${p.badge}</span>
       <h2>${p.title}</h2>
       ${tagHTML(p.tags)}

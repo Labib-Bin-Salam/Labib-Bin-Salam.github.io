@@ -119,8 +119,6 @@ a{color:inherit;text-decoration:none}
 .ref-link{display:inline-flex;align-items:center;gap:4px;font-family:var(--mono);font-size:11px;line-height:16px;letter-spacing:.02em;color:var(--blue);background:#fff;border:1px solid #c7cbfd;padding:3px 9px;border-radius:99px;transition:background .15s,color .15s,border-color .15s}
 .ref-link:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
 .ref-acc{font-size:12px;line-height:16px;color:#9ca3af}
-.credit{font-size:12px;line-height:18px;color:var(--muted);margin:-4px 0 14px}
-.credit a{text-decoration:underline;text-underline-offset:2px}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease,box-shadow .18s,border-color .18s}
 .reveal.in{opacity:1;transform:none}
 .reveal.in:hover{transform:translateY(-3px)}
