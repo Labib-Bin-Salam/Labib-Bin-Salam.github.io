@@ -92,7 +92,7 @@ const projects = [
   badge: "Digital strategy insight",
   blocks: [
     { h: "Introduction" },
-    { p: "The application of artificial intelligence in the retail industry is now moving towards the point of purchase. With the use of AI-powered visualization technology, consumers can redesign their spaces and view product samples even before buying them. This article discusses the trend using IKEA Kreativ as an example." },
+    { p: "The application of artificial intelligence in the retail industry is now moving towards the point of purchase. With the use of AI-powered visualisation technology, consumers can redesign their spaces and view product samples even before buying them. This article discusses the trend using IKEA Kreativ as an example." },
     { h: "Trend analysis" },
     { p: "The IKEA Kreativ app uses computer vision technology as well as 3D modelling to scan the room, get rid of all the furniture in it, and then add models of products to it (IKEA, 2022)." },
     { p: "This is similar to how IKEA's earlier IKEA Place app (Ozturkcan, 2021) operates in that it solves one problem." },
