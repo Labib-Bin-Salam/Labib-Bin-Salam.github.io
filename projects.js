@@ -12,7 +12,7 @@ const projects = [
     </div>`,
   credit: { title: "Southwark Street at Night", by: "mhx", license: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:Southwark_Street_at_Night_(8365519907).jpg" },
   tags: ["Power BI", "Python", "STATS19", "Key Influencers", "Forecasting", "Road safety", "Critical evaluation"],
-  short: "Data analysis was done with the help of Python; I cleaned 513,801 collision records (2021–2025) and created a four-page Power BI report which highlights KSI rates instead of total collisions numbers.",
+  short: "A Power BI dashboard built from 513,801 STATS19 records, testing whether its AI features can explain Southwark's rise in serious road collisions.",
   badge: "Tool or concept application",
   blocks: [
     { h: "Introduction" },
@@ -47,7 +47,7 @@ const projects = [
     </div>
     <span class="verdict">Tribunal: airline liable for its chatbot</span>`,
   tags: ["Case analysis", "AI ethics", "AI4People", "Governance", "Customer service AI", "Moffatt v. Air Canada"],
-  short: "Air Canada's chatbot told the distressed customer that a bereavement discount could be used after the trip. Air Canada’s policy was contrary to this.",
+  short: "What the Moffatt v. Air Canada ruling shows about chatbot accuracy, governance and who is accountable when AI gets it wrong.",
   badge: "Case-based analysis",
   blocks: [
     { h: "Introduction" },
@@ -75,7 +75,7 @@ const projects = [
         ["Liability denied", "International publicity, chatbot apparently withdrawn", "<i>Explicability</i><br>accountability", "Named owner, fast goodwill refunds"]
       ] }, cap: "Table 1. Failures in the Air Canada case mapped to performance implications, the five AI4People principles and controls (author's own analysis)." },
     { h: "Conclusion" },
-    { p: "This case shows that a company is responsible for everything its chatbot says. Both the chatbot and the telephone agent gave the wrong rule, so the problem was governance, not just the technology. Air Canada should keep one updated source for its policies, test the system before deployment, send complex or sensitive questions to a human agent, and accept responsibility when it gets things wrong." }
+    { p: "This case shows that a company can be held liable for what its chatbot says. The chatbot gave the wrong rule and the phone agent missed the correct one, so the problem was governance, not just the technology. Air Canada should keep one updated source for its policies, test the system before deployment, send complex or sensitive questions to a human agent, and accept responsibility for errors." }
   ]
 },
 {
@@ -88,7 +88,7 @@ const projects = [
     <div class="ar-steps"><span>Scan</span><span>Erase</span><span class="on">Place</span><span>Decide</span></div>`,
   credit: { title: "Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting", by: "Shixart1985", license: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg" },
   tags: ["Digital strategy", "IKEA Kreativ", "SWOT analysis", "Barney's VRIN tests", "Retail AI", "Privacy", "Technology Acceptance Model"],
-  short: "The application of artificial intelligence in the retail industry is now moving towards the point of purchase. With the use of AI-powered visualization technology, consumers can redesign their spaces and view product samples even before buying them.",
+  short: "How IKEA Kreativ uses AI to show furniture in customers' own rooms, and whether it gives IKEA a lasting competitive advantage.",
   badge: "Digital strategy insight",
   blocks: [
     { h: "Introduction" },
@@ -102,7 +102,7 @@ const projects = [
       ["3 · Place", "True-to-scale 3D products are added.", "Risk: colour and size must be accurate."],
       ["4 · Decide", "The customer judges fit before buying.", "Risk: touch and comfort stay unknown."]
     ], cap: "Figure 7. How IKEA Kreativ works and where each step adds risk (author's own diagram, based on IKEA, 2022)." },
-    { p: "The augmented reality technology, which is the most studied, helps to make the decision-making process easier for the customer, but not as much as for the privacy-oriented customers (Hilken <i>et al.</i>, 2017). Impact on the sales of the augmented reality-based app that is used for the cosmetics industry was insignificant, but bigger for the more expensive and unpopular items (Tan, Chandukala and Reddy, 2022); this can be true for the furniture industry as well, but its effect on furniture sales is still not tested. According to the Technology Acceptance Model (Davis, 1989), Kreativ will be seen as useful, but its ease of use is less certain. My own test points both ways (Figure 8): the predefined rooms remove the need to scan, but each of the five products I added came with a prompt to move it, which adds effort for the customer." },
+    { p: "The augmented reality technology, which is the most studied, helps to make the decision-making process easier for the customer, but not as much as for the privacy-oriented customers (Hilken <i>et al.</i>, 2017). Use of an augmented reality app in the cosmetics industry was linked to higher sales, especially for the more expensive and less popular items (Tan, Chandukala and Reddy, 2022); this can be true for the furniture industry as well, but its effect on furniture sales is still not tested. According to the Technology Acceptance Model (Davis, 1989), Kreativ will be seen as useful, but its ease of use is less certain. My own test points both ways (Figure 8): the predefined rooms remove the need to scan, but each of the five products I added came with a prompt to move it, which adds effort for the customer." },
     { fig: [{ src: "images/image9.jpg" }], cap: "Figure 8. My test of IKEA Kreativ on 29 November 2026. In five trials in a ready-made room (a bookcase, a shelving unit, two sofas and a TV bench) every item was auto-placed with the prompt \"you might want to move it to a better spot\"; the first, a BILLY bookcase, is shown. The prompt may appear for every added item; I did not test moving items or scanning, which requires the phone app (author's own screenshot of ikea.com/us; interface © Inter IKEA Systems B.V.)." },
     { h: "Critical evaluation" },
     { p: "The opportunity is real but conditional (Figure 9): its strengths are owned assets, while its threats grow from the room data that creates value. Visualisation cannot convey texture or comfort, which matter to shoppers with a high need for touch (Peck and Childers, 2003). Kreativ's costs include 3D modelling of the catalogue, staff retraining, and securing room scans, personal data once linked to an account (Information Commissioner's Office, 2023)." },

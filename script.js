@@ -151,3 +151,23 @@ body.addEventListener("click", e => {
   const img = e.target.closest("img[data-zoom]");
   if (img) img.classList.toggle("zoomed");
 });
+
+/* Section menu: highlight the section in view */
+(() => {
+  const links = [...document.querySelectorAll('.sidenav a')];
+  const ids = links.map(a => a.dataset.sec);
+  const set = id => links.forEach(a => a.classList.toggle('on', a.dataset.sec === id));
+  const update = () => {
+    const y = window.innerHeight * 0.35;
+    let current = ids[0];
+    for (const id of ids) {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= y) current = id;
+    }
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = ids[ids.length - 1];
+    set(current);
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
